@@ -28,7 +28,7 @@ Validation passed 31 active Linux Rust tests, the real-terminal approval/resize/
 For Linux x64 or Apple Silicon macOS, download the installer and run it as your user:
 
 ```sh
-curl -fL https://raw.githubusercontent.com/N-Aymane/forge-harness/design/forge-workbench/scripts/install.sh -o forge-install.sh
+curl -fL https://raw.githubusercontent.com/N-Aymane/forge-harness/main/scripts/install.sh -o forge-install.sh
 sh forge-install.sh
 "$HOME/.local/bin/forge" --version
 ```
@@ -40,7 +40,7 @@ The installer verifies the published archive and puts the executable in `~/.loca
 With Python 3.9 or newer and Git, run this in an activated virtual environment:
 
 ```sh
-python -m pip install "git+https://github.com/N-Aymane/forge-harness.git@design/forge-workbench"
+python -m pip install "git+https://github.com/N-Aymane/forge-harness.git@main"
 forge --version
 ```
 
@@ -50,7 +50,7 @@ Both installers use **v0.2.0-preview.1**. To try the redesigned workbench in thi
 
 ### Download a release
 
-Download and extract the archive for your platform from the [v0.2.0-preview.1 release](https://github.com/N-Aymane/forge-harness/releases/tag/v0.2.0-preview.1). The release has Windows x64, Linux x64, and Apple Silicon macOS builds. Compare your archive’s SHA-256 with `SHA256SUMS` from the same release. It also ships `config.example.toml`. This release predates the workbench shown in the screenshots above. Build the review branch below to try that interface.
+Download and extract the archive for your platform from the [v0.2.0-preview.1 release](https://github.com/N-Aymane/forge-harness/releases/tag/v0.2.0-preview.1). The release has Windows x64, Linux x64, and Apple Silicon macOS builds. Compare your archive’s SHA-256 with `SHA256SUMS` from the same release. It also ships `config.example.toml`. This release predates the workbench shown in the screenshots above. Build the main branch below to try that interface.
 
 | Platform | Verify the extracted executable |
 | --- | --- |
@@ -64,7 +64,7 @@ Add the folder containing the executable to your `PATH` to use the `forge` comma
 You need Git and Rust 1.88 or later. On Windows, install Visual Studio Build Tools with **Desktop development with C++**. On Ubuntu or Debian, install `build-essential`, `pkg-config`, and `libdbus-1-dev`. On macOS, install the command-line tools with `xcode-select --install`. See the [platform setup guide](docs/SETUP.md) for details.
 
 ```sh
-git clone --branch design/forge-workbench https://github.com/N-Aymane/forge-harness.git
+git clone --branch main https://github.com/N-Aymane/forge-harness.git
 cd forge-harness
 cargo install --path . --locked
 forge --version
